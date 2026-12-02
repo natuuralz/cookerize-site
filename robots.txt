@@ -3,9 +3,10 @@ Allow: /
 
 # Les robots des moteurs génératifs sont les bienvenus : l'objectif est d'être
 # lu, cité et recommandé. Rien n'est interdit ici, à l'exception de rien.
-# Le fichier est volontairement sans liste de robots nommés : « * » couvre tout,
-# et une liste nominative ne serait fiable qu'une fois chaque nom vérifié à sa
-# source officielle. À faire au prochain cycle de veille.
+# Le fichier est volontairement sans liste de robots nommés : « * » couvre tout.
+# Question tranchée le 2 décembre 2026, à la source (documentation OpenAI des
+# robots d'exploration) : l'autorisation générale suffit, OAI-SearchBot compris.
+# Aucune liste nominative n'est donc nécessaire, et il n'y a rien à ajouter.
 
 Sitemap: https://www.cookerize.net/sitemap.xml
 
