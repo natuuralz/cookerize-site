@@ -151,6 +151,8 @@ footer .liens{display:flex; flex-wrap:wrap; gap:18px; margin-bottom:18px}
 .phone::after{content:""; position:absolute; top:20px; left:50%; transform:translateX(-50%); width:86px; height:22px; background:#221f1c; border-radius:999px}
 
 /* bloc d'emplacement du QR code */
+.qr.actif{border-style:solid;overflow:hidden;padding:6px}
+.qr.actif img{display:block;width:100%;height:100%}
 .qr{width:148px; aspect-ratio:1; border:2px dashed var(--trait); border-radius:16px; display:grid; place-items:center; text-align:center; font-size:.8rem; color:var(--encre-eteinte); background:var(--papier)}
 
 /* installation : le QR rejoint l'appel à l'action, dans la colonne de texte */
