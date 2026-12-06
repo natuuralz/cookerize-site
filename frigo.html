@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuisiner avec ce qu'il reste dans le frigo — Cookerize</title>
-<meta name="description" content="Comment décider quoi cuisiner avec ce qu'on a déjà : la méthode, les aliments qui s'accommodent, et ce que fait Cookerize.">
+<title>Vide-frigo : que cuisiner avec ce qu'il reste ? — Cookerize</title>
+<meta name="description" content="La méthode du vide-frigo : commencer par ce qui s'abîme, ranger les ingrédients par rôles, composer un vrai repas avec ce qu'on a déjà, sans passer par le magasin.">
 <!-- SEO-GEO : bloc posé le 17/11/2026 — début -->
 <link rel="canonical" href="https://www.cookerize.net/frigo.html">
 <link rel="alternate" hreflang="fr" href="https://www.cookerize.net/frigo.html">
@@ -28,7 +28,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Cuisiner avec ce qu'il reste dans le frigo",
+          "name": "Vide-frigo : que cuisiner avec ce qu'il reste ?",
           "item": "https://www.cookerize.net/frigo.html"
         }
       ]
@@ -37,8 +37,8 @@
       "@type": "WebPage",
       "@id": "https://www.cookerize.net/frigo.html#page",
       "url": "https://www.cookerize.net/frigo.html",
-      "name": "Cuisiner avec ce qu'il reste dans le frigo",
-      "description": "Comment décider quoi cuisiner avec ce qu'on a déjà : la méthode, les aliments qui s'accommodent, et ce que fait Cookerize.",
+      "name": "Vide-frigo : que cuisiner avec ce qu'il reste ?",
+      "description": "La méthode du vide-frigo : commencer par ce qui s'abîme, ranger les ingrédients par rôles, composer un vrai repas avec ce qu'on a déjà, sans passer par le magasin.",
       "inLanguage": "fr",
       "isPartOf": {
         "@id": "https://www.cookerize.net/#website"
@@ -57,6 +57,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
+  .guide ul,.guide ol{margin:.4rem 0 1rem;padding-left:1.3rem;line-height:1.7;color:var(--encre-douce)}
+  .guide li{margin-bottom:.4rem}
+  .guide h3{margin:1.6rem 0 .3rem;font-size:1.02rem;color:var(--encre)}
+  .guide .roles dt{font-weight:600;color:var(--encre);margin-top:.8rem}
+  .guide .roles dd{margin:.1rem 0 .6rem 0;color:var(--encre-douce)}
+  .guide .q h3{margin-bottom:.2rem}
   .guide p{line-height:1.7;color:var(--encre-douce)}
   .guide h2{margin:2.2rem 0 .6rem;font-size:1.25rem}
   .guide .intro{font-size:1.05rem;color:var(--encre)}
@@ -84,34 +90,83 @@
   </div>
 </header>
 
-<main class="enveloppe guide" style="max-width:52rem;padding:2.5rem 1.25rem 4rem">
-  <h1>Cuisiner avec ce qu'il reste dans le frigo</h1>
-  <p class="intro">Le repas du soir se décide rarement au magasin. Il se décide devant un frigo ouvert, avec trois légumes qui commencent à fatiguer et un fond de placard. Voici comment en sortir un vrai repas — et ce que l'application fait à votre place.</p>
+<main class="enveloppe guide" style="max-width:46rem;padding:2.5rem 1.25rem 4rem">
+  <h1>Vide-frigo : que cuisiner avec ce qu'il reste ?</h1>
+  <p class="intro">Un vide-frigo, c'est un repas fait avec ce qui est déjà là, sans repasser par le magasin. La méthode tient en une phrase : <strong>commencez par ce qui va s'abîmer, puis donnez à votre plat quatre rôles</strong> — une base, une protéine, un aromate, une matière grasse. Quand les quatre sont présents, il y a un dîner.</p>
 
-  <h2>Commencer par ce qui va s'abîmer</h2>
-  <p>Avant de chercher une idée, regardez ce qui est le plus pressé : un légume mou, une viande à consommer, un reste de la veille. C'est lui qui commande le plat, pas l'inverse. Un repas qui sauve trois aliments vaut mieux qu'un repas qui en ouvre cinq.</p>
+  <h2>1. Commencez par ce qui va s'abîmer</h2>
+  <p>Avant de chercher une idée, regardez ce qui est le plus pressé : un légume qui ramollit, une viande à consommer, un reste de la veille. C'est lui qui commande le plat, pas l'inverse. Un repas qui sauve trois aliments vaut mieux qu'un repas qui en ouvre cinq.</p>
   <p>Le reste cuit de la veille — riz, pâtes, pommes de terre, légumes rôtis — n'est pas un déchet : c'est une base. Une poêlée, une soupe, un gratin, une salade tiède se construisent dessus en dix minutes.</p>
 
-  <h2>Réfléchir en rôles, pas en recettes</h2>
-  <p>Une recette tient debout avec quatre rôles : une base (féculent, pain, légume consistant), une protéine (viande, poisson, œufs, légumineuses), un aromatique (oignon, ail, épice, herbe) et une matière grasse. Presque tout ce que vous avez entre dans une de ces cases.</p>
-  <p>C'est plus souple qu'il n'y paraît : les légumineuses remplacent la viande, les pommes de terre remplacent le riz, les herbes font le plat. Quand les quatre rôles sont là, il y a un repas.</p>
+  <h2>2. Rangez ce que vous avez par rôles, pas par recettes</h2>
+  <p>Chercher « une recette avec courgette, riz et jambon » ne donne presque jamais ce qu'on a sous la main. Chercher « une base, une protéine, un aromate » donne toujours quelque chose. Presque tout ce qui est dans un frigo entre dans une de ces quatre cases :</p>
+  <dl class="roles">
+    <dt>La base</dt>
+    <dd>Pâtes, riz, semoule, pommes de terre, pain, légumineuses, légume consistant. C'est ce qui remplit l'assiette.</dd>
+    <dt>La protéine</dt>
+    <dd>Viande, poisson, œufs, fromage, légumineuses. Les légumineuses font le travail de la viande ; les œufs aussi, pour un repas du soir.</dd>
+    <dt>L'aromate</dt>
+    <dd>Oignon, ail, échalote, herbes fraîches ou sèches, épices, citron, vinaigre. C'est lui qui décide si le plat sera méditerranéen, asiatique ou du dimanche.</dd>
+    <dt>La matière grasse</dt>
+    <dd>Huile, beurre, crème. Sans elle, un plat de légumes reste triste même quand tout est cuit correctement.</dd>
+  </dl>
+  <p>Les rôles se remplacent sans rien racheter : pommes de terre à la place du riz, pois chiches à la place de la viande, une cuillère de yaourt à la place de la crème.</p>
 
-  <h2>Ce sont les aromates et la cuisson qui changent le pays</h2>
-  <p>Le même trio légume, protéine, féculent donne une poêlée asiatique, un plat méditerranéen ou une cocotte du dimanche. Un citron, une cuillère de sauce soja, un peu de cumin : la recette change sans rien racheter.</p>
+  <h2>3. Six combinaisons qui marchent avec presque rien</h2>
+  <h3>Pâtes, reste de légumes, œuf</h3>
+  <p>Faites revenir les légumes, ajoutez les pâtes cuites, cassez un œuf dessus et couvrez trente secondes. Le jaune fait la sauce.</p>
+  <h3>Riz, une protéine, citron</h3>
+  <p>Poêlée vive, sauce soja ou citron en fin de cuisson, herbes si vous en avez. Le riz de la veille est meilleur que du riz frais pour ça : il ne colle plus.</p>
+  <h3>Pommes de terre, fromage, crème</h3>
+  <p>Tranchez, salez, couvrez de crème et de fromage, four chaud jusqu'à ce que le dessus dore. Un gratin ne demande jamais d'ingrédient rare.</p>
+  <h3>Légumineuses, tomate, cumin</h3>
+  <p>Une boîte de pois chiches ou de lentilles, une tomate ou un fond de coulis, une cuillère de cumin : dix minutes, et c'est un plat complet.</p>
+  <h3>Pain rassis, œuf, lait</h3>
+  <p>Le pain perdu salé existe aussi : trempé dans l'œuf battu avec un peu de lait, poêlé, servi avec ce qui reste de fromage ou de salade.</p>
+  <h3>Tous les légumes fatigués, un bouillon</h3>
+  <p>Ce qui ne tient plus en morceaux tient très bien en soupe : eau ou bouillon, vingt minutes, mixage. C'est la sortie la plus simple pour un fond de panier.</p>
+
+  <h2>4. Ce qui fait rater un vide-frigo</h2>
+  <ul>
+    <li><strong>Trop d'ingrédients.</strong> Quatre ou cinq suffisent. Au-delà, on ne sent plus rien et on cuisine plus longtemps.</li>
+    <li><strong>Pas assez d'acidité.</strong> Un filet de citron ou de vinaigre en fin de cuisson rattrape un plat qui semble fade plus sûrement qu'une pincée de sel de plus.</li>
+    <li><strong>Le sel trop tard.</strong> Salez les légumes au début pour qu'ils rendent leur eau, goûtez à la fin.</li>
+    <li><strong>Feu trop fort sur les légumes aqueux.</strong> Ils attachent avant de cuire. Feu moyen, et on attend.</li>
+    <li><strong>Une seule texture.</strong> Un plat mou sans rien de croustillant lasse, même bon. Quelques graines, un reste de pain grillé, une poignée de salade suffisent.</li>
+  </ul>
+
+  <h2>5. Les restes : jusqu'où on peut aller</h2>
+  <p>Un reste cuit se garde trois jours au frigo, dans une boîte fermée, et se réchauffe à fond avant d'être mangé. Au-delà, on ne discute pas : on jette. Et un plat réchauffé qu'on ne finit pas ne repart pas une troisième fois au frigo.</p>
+  <p>Ce qui se garde bien plus longtemps, et qu'on oublie souvent : le pain au congélateur, les herbes dans un verre d'eau, le fromage entamé bien emballé, les légumes-racines dans un endroit frais et sombre.</p>
 
   <div class="app">
     <h2>Ce que Cookerize fait, là-dessus</h2>
-    <p>Vous dites ce que vous avez. L'application propose d'abord les recettes qui utilisent le plus de ce que vous avez déjà — celles dont la plupart des ingrédients sont déjà chez vous.</p>
-    <p>Le frigo se range par rayon, comme une vraie cuisine : légumes, viandes, crèmerie, épicerie, épices. Et quand vous faites vos courses, cocher une ligne de la liste fait entrer l'ingrédient dans le frigo : ce que vous avez est toujours à jour.</p>
+    <p>Vous dites ce que vous avez. L'application propose d'abord les recettes qui utilisent le plus de ce que vous avez déjà — celles dont la plupart des ingrédients sont déjà chez vous, avant celles qui demanderaient un détour par le magasin.</p>
+    <p>Le frigo se range par rayon, comme une vraie cuisine : légumes, viandes, crèmerie, épicerie, épices. Et quand vous faites vos courses, cocher une ligne de la liste fait entrer l'ingrédient dans le frigo : ce que vous avez est toujours à jour, sans rien retaper.</p>
+    <p>Le carnet compte plus de 1100 recettes illustrées, et tout fonctionne hors ligne, y compris en cuisine quand le réseau ne passe pas.</p>
   </div>
 
+  <section class="q">
+    <h2>Questions qu'on se pose devant un frigo ouvert</h2>
+    <h3>Combien d'ingrédients faut-il pour un vide-frigo ?</h3>
+    <p>Quatre à six, en comptant l'huile, le sel et l'aromate. C'est le nombre qui couvre les quatre rôles sans transformer le dîner en liste de courses.</p>
+    <h3>Peut-on faire un vide-frigo sans viande ?</h3>
+    <p>Oui, et c'est le cas le plus fréquent. Les œufs, les légumineuses, le fromage ou un reste de céréales tiennent le rôle de la protéine.</p>
+    <h3>Que faire d'un reste de riz ou de pâtes ?</h3>
+    <p>Une poêlée : matière grasse chaude, l'aromate d'abord, le reste ensuite, une protéine au choix, et une acidité pour finir. C'est le plat le plus rapide de la semaine.</p>
+    <h3>Comment savoir si un aliment est encore bon ?</h3>
+    <p>La date, l'aspect et l'odeur, dans cet ordre. Une viande ou un plat cuisiné qui fait douter ne se sauve pas par la cuisson ; un légume qui ramollit, lui, se sauve très bien en soupe ou en gratin.</p>
+    <h3>Faut-il des ingrédients spéciaux ?</h3>
+    <p>Non. Sel, matière grasse, un aromate et une acidité couvrent presque tout. C'est la méthode qui fait le plat, pas le placard.</p>
+  </section>
+
   <p class="lire">À lire aussi :
-    <a href="batch-cooking.html">le batch cooking avec vos recettes</a> —
+    <a href="batch-cooking.html">le batch cooking avec vos propres recettes</a> —
     <a href="creer-une-recette.html">écrire une recette qui se suit vraiment</a> —
-    <a href="produits-de-saison.html">les produits de saison selon votre région</a>
+    <a href="produits-de-saison.html">les produits de saison selon votre région</a> —
+    <a href="faq.html">les questions fréquentes sur l'application</a>
   </p>
 </main>
-
 <footer>
   <div class="enveloppe">
     <div class="liens">
