@@ -12,6 +12,31 @@
 
 Éditeur : Cookerize. Site officiel : https://www.cookerize.net
 
+## Recettes
+
+- [Toutes les recettes (français)](https://www.cookerize.net/recettes/) — 1276 recettes, chacune avec ses ingrédients, ses étapes, ses temps et ses portions.
+- [All recipes (English)](https://www.cookerize.net/en/recipes/)
+- [Todas las recetas (Español)](https://www.cookerize.net/es/recetas/)
+
+Quatorze collections, dans les trois langues, à partir des mêmes recettes :
+
+- [Batch cooking](https://www.cookerize.net/recettes/batch-cooking.html)
+- [Végétariennes](https://www.cookerize.net/recettes/vegetarien.html)
+- [Vegan](https://www.cookerize.net/recettes/vegan.html)
+- [Pas chères](https://www.cookerize.net/recettes/pas-cher.html)
+- [Rapides](https://www.cookerize.net/recettes/rapide.html)
+- [Sans gluten](https://www.cookerize.net/recettes/sans-gluten.html)
+- [Sans lactose](https://www.cookerize.net/recettes/sans-lactose.html)
+- [Sans cuisson](https://www.cookerize.net/recettes/sans-cuisson.html)
+- [Au four](https://www.cookerize.net/recettes/au-four.html)
+- [Une seule casserole](https://www.cookerize.net/recettes/une-casserole.html)
+- [Mijotées](https://www.cookerize.net/recettes/mijotees.html)
+- [Apéritif](https://www.cookerize.net/recettes/apero.html)
+- [Légères](https://www.cookerize.net/recettes/legeres.html)
+- [Poisson](https://www.cookerize.net/recettes/poisson.html)
+
+Les équivalents anglais sont sous /en/recipes/ et espagnols sous /es/recetas/.
+
 ## Pages principales
 
 - [Accueil (français)](https://www.cookerize.net/) — ce que fait l'application, écran par écran.
