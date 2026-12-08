@@ -192,3 +192,33 @@ footer .liens{display:flex; flex-wrap:wrap; gap:18px; margin-bottom:18px}
   .installe{flex-direction:column; align-items:flex-start}
   .installe .qr{width:118px}
 }
+
+/* ————— Menu du haut, version téléphone —————
+   Sous 760 px, la bande de liens débordait : elle devient un panneau vertical
+   qu'on ouvre avec le bouton. Sans JavaScript : une case à cocher et son
+   étiquette suffisent, et la navigation reste utilisable même si le script
+   échoue. */
+.menu-case{position:absolute; width:1px; height:1px; opacity:0; pointer-events:none}
+.menu-btn{display:none}
+@media (max-width:759px){
+  header .enveloppe{flex-wrap:wrap; height:auto; padding-top:.5rem; padding-bottom:.5rem; row-gap:.35rem}
+  .menu-btn{display:inline-flex; align-items:center; justify-content:center; width:44px; height:40px;
+    margin-left:auto; border:1px solid var(--trait); border-radius:12px; background:var(--papier);
+    cursor:pointer; order:2}
+  .menu-btn span{display:block; width:18px; height:2px; background:var(--encre); position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:""; position:absolute; left:0; width:18px; height:2px; background:var(--encre)}
+  .menu-btn span::before{top:-6px}
+  .menu-btn span::after{top:6px}
+  header nav{display:none; order:9; flex:1 0 100%; width:100%; flex-direction:column; gap:0;
+    padding:.2rem 0 .35rem; overflow:visible; white-space:normal}
+  header nav a{padding:.6rem 0; border-bottom:1px solid var(--trait); font-size:1rem}
+  header nav a:last-child{border-bottom:0}
+  .menu-case:checked ~ nav{display:flex}
+  .langues{order:3; margin-left:8px}
+}
+
+/* ————— Photos de recette —————
+   Plus petites sur ordinateur (la colonne de lecture fait 46 rem, l'image non),
+   un peu plus petites sur téléphone, où elles sont servies en 480 px. */
+.recette .ph{max-width:32rem; margin-left:auto; margin-right:auto}
+@media (max-width:430px){ .recette .ph{width:92%; max-width:none} }
