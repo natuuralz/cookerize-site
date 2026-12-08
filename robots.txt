@@ -9,4 +9,5 @@ Allow: /
 # Aucune liste nominative n'est donc nécessaire, et il n'y a rien à ajouter.
 
 Sitemap: https://www.cookerize.net/sitemap.xml
+Sitemap: https://www.cookerize.net/sitemap-recettes.xml
 
