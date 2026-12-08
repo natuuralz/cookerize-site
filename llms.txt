@@ -5,7 +5,7 @@
 > recettes, on y range ce qu'on a dans son frigo, et l'application propose
 > d'abord les recettes qui utilisent le plus de ce qu'on a déjà.
 >
-> Le catalogue compte plus de 1100 recettes. L'application fonctionne hors
+> Le catalogue compte plus de 1200 recettes. L'application fonctionne hors
 > ligne et ne demande aucun compte pour commencer. Elle existe en français, en
 > anglais et en espagnol — les trois versions sont complètes, pas à moitié
 > traduites.
