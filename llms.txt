@@ -24,6 +24,7 @@ Quatorze collections, dans les trois langues, à partir des mêmes recettes :
 - [Végétariennes](https://www.cookerize.net/recettes/vegetarien.html)
 - [Vegan](https://www.cookerize.net/recettes/vegan.html)
 - [Pas chères](https://www.cookerize.net/recettes/pas-cher.html)
+- [Riches en protéines](https://www.cookerize.net/recettes/proteines.html)
 - [Rapides](https://www.cookerize.net/recettes/rapide.html)
 - [Sans gluten](https://www.cookerize.net/recettes/sans-gluten.html)
 - [Sans lactose](https://www.cookerize.net/recettes/sans-lactose.html)
