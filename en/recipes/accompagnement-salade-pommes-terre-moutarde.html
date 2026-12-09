@@ -40,6 +40,33 @@
 .batch-note{background:var(--sauge-clair);border:1px solid var(--trait);border-radius:14px;padding:12px 14px;font-size:.95rem}
 @media (max-width:430px){.ing .mesure{flex:0 0 5rem}}
 </style>
+<style>
+.page{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+.page .recette{max-width:none;margin:0;padding:0 0 3.5rem}
+.cherche{position:relative;margin:1.6rem 0 0}
+.cherche input{width:100%;box-sizing:border-box;padding:11px 13px;border:1px solid #d8d5cf;
+  border-radius:12px;font:inherit;background:#fff;color:inherit}
+.cherche input:focus{outline:2px solid #8a6a3f;outline-offset:1px}
+.cherche .res{position:absolute;z-index:9;left:0;right:0;margin-top:4px;background:#fff;
+  border:1px solid #ddd;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.09)}
+.cherche .res a{display:block;padding:10px 13px;text-decoration:none;color:inherit;
+  border-bottom:1px solid #f1efeb;font-size:.96rem}
+.cherche .res a:last-child{border-bottom:0}
+.cherche .res a:hover,.cherche .res a:focus{background:#f7f5f1}
+.cats{margin:1.6rem 0 0}
+.cats h2{font-size:1rem;margin:0 0 .55em;letter-spacing:.01em}
+.cats ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.cats li{margin:0 0 .4em}
+.cats a{text-decoration:none;color:inherit;border-bottom:1px solid #e6e2da}
+.cats a:hover{color:#8a6a3f}
+@media (min-width:1024px){
+  .page{max-width:66rem;display:grid;grid-template-columns:minmax(0,1fr) 16rem;
+    gap:0 2rem;align-items:start}
+  .page>.cherche{grid-column:1;grid-row:1;margin:2rem 0 0}
+  .page>.recette{grid-column:1;grid-row:2;padding:1.6rem 0 3.5rem}
+  .page>.cats{grid-column:2;grid-row:1 / span 2;position:sticky;top:1rem;margin:2rem 0 0}
+}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Recipe", "@id": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#recette", "name": "Potato Salad with Mustard", "description": "A salad of warm potatoes coated in a mustard vinaigrette with shallots and chives.", "image": ["https://www.cookerize.net/photos/accompagnement-salade-pommes-terre-moutarde.webp"], "inLanguage": "en", "author": {"@type": "Organization", "name": "Cookerize"}, "publisher": {"@type": "Organization", "name": "Cookerize"}, "recipeCategory": "Plat", "keywords": "catalogue, accompagnement, salade, vegetarien", "recipeYield": "4 servings", "recipeIngredient": ["800 g potato", "2 shallot", "2 tbsp mustard", "3 tbsp olive oil", "2 tbsp vinegar", "0.5 bunch chives", "1 pinch salt", "1 pinch pepper"], "recipeCuisine": "", "datePublished": "2026-10-24", "recipeInstructions": [{"@type": "HowToStep", "position": 1, "name": "Step 1", "text": "Wash the potatoes and cook them for 20 minutes in salted boiling water with their skin, until they are tender.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-1"}, {"@type": "HowToStep", "position": 2, "name": "Step 2", "text": "Meanwhile, peel and finely chop the shallots, and finely chop the chives.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-2"}, {"@type": "HowToStep", "position": 3, "name": "Step 3", "text": "Whisk the mustard, the vinegar and the olive oil in a bowl to make the vinaigrette.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-3"}, {"@type": "HowToStep", "position": 4, "name": "Step 4", "text": "Season the vinaigrette with salt and pepper.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-4"}, {"@type": "HowToStep", "position": 5, "name": "Step 5", "text": "Drain the potatoes and cut them into rounds while still warm.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-5"}, {"@type": "HowToStep", "position": 6, "name": "Step 6", "text": "Pour the warm potatoes into the bowl and add the finely chopped shallots.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-6"}, {"@type": "HowToStep", "position": 7, "name": "Step 7", "text": "Mix gently to coat the potatoes well with the vinaigrette.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-7"}, {"@type": "HowToStep", "position": 8, "name": "Step 8", "text": "Scatter with finely chopped chives and serve warm.", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html#etape-8"}], "totalTime": "PT35M", "prepTime": "PT15M", "cookTime": "PT20M", "url": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cookerize", "item": "https://www.cookerize.net/en/"}, {"@type": "ListItem", "position": 2, "name": "All recipes", "item": "https://www.cookerize.net/en/recipes/"}, {"@type": "ListItem", "position": 3, "name": "Potato Salad with Mustard", "item": "https://www.cookerize.net/en/recipes/accompagnement-salade-pommes-terre-moutarde.html"}]}]}</script>
 </head>
 <body>
@@ -50,9 +77,34 @@
     <input class="menu-case" id="menu-en" type="checkbox">
     <label class="menu-btn" for="menu-en" aria-label="Menu"><span></span></label>
     <nav><a href="../">Home</a><a href="../fridge.html">The fridge</a><a href="../batch-cooking.html">Batch cooking</a><a href="../meal-plan.html">Planning</a><a href="../recipes/">Recipes</a><a href="../faq.html">Questions</a></nav>
-    <span class="langues"><a href="../../recettes/accompagnement-salade-pommes-terre-moutarde.html" hreflang="fr" lang="fr" aria-label="Français">Français</a><a href="../../es/recetas/accompagnement-salade-pommes-terre-moutarde.html" hreflang="es" lang="es" aria-label="Español">Español</a></span>
+    <span class="langues"><a href="../../recettes/accompagnement-salade-pommes-terre-moutarde.html" hreflang="fr" lang="fr" aria-label="Français"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect width="3" height="2" fill="#fff"/><rect width="1" height="2" fill="#002395"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg>Français</a><a href="../../es/recetas/accompagnement-salade-pommes-terre-moutarde.html" hreflang="es" lang="es" aria-label="Español"><svg class="drapeau" viewBox="0 0 3 2" width="18" height="12" aria-hidden="true" focusable="false"><rect width="3" height="2" fill="#AA151B"/><rect y="0.5" width="3" height="1" fill="#F1BF00"/></svg>Español</a></span>
   </div>
 </header>
+<div class="page">
+<form class="cherche" role="search" onsubmit="return false">
+  <input type="search" name="q" autocomplete="off" placeholder="Search a recipe" aria-label="Search a recipe" data-index="recherche.json" data-lien="">
+  <div class="res" role="listbox" hidden></div>
+</form>
+  <aside class="cats">
+    <h2>Categories</h2>
+    <ul>
+    <li><a href="starters.html">Appetisers</a></li>
+    <li><a href="oven.html">Baked</a></li>
+    <li><a href="batch-cooking.html">Batch cooking</a></li>
+    <li><a href="budget.html">Budget</a></li>
+    <li><a href="fish.html">Fish</a></li>
+    <li><a href="gluten-free.html">Gluten-free</a></li>
+    <li><a href="high-protein.html">High-protein</a></li>
+    <li><a href="lactose-free.html">Lactose-free</a></li>
+    <li><a href="light.html">Light</a></li>
+    <li><a href="no-cook.html">No-cook</a></li>
+    <li><a href="one-pot.html">One pot</a></li>
+    <li><a href="quick.html">Quick</a></li>
+    <li><a href="slow-cooked.html">Stews</a></li>
+    <li><a href="vegan.html">Vegan</a></li>
+    <li><a href="vegetarian.html">Vegetarian</a></li>
+    </ul>
+  </aside>
 <main class="recette">
   <h1>Potato Salad with Mustard</h1>
   <p class="chapeau">A salad of warm potatoes coated in a mustard vinaigrette with shallots and chives.</p>
@@ -102,5 +154,38 @@
     <div class="qr actif"><img src="../../img/qr-play.png" alt="Google Play"></div>
   </div>
 </main>
+</div>
+<script>
+(function () {
+  var f = document.querySelector('.cherche'); if (!f) return;
+  var i = f.querySelector('input'), r = f.querySelector('.res'), donnees = null;
+  function ecrire(liste) {
+    if (!liste.length) { r.hidden = true; r.innerHTML = ''; return; }
+    var s = '';
+    for (var k = 0; k < liste.length; k++)
+      s += '<a href="' + i.dataset.lien + liste[k].i + '.html">' + liste[k].t + '</a>';
+    r.innerHTML = s; r.hidden = false;
+  }
+  function filtrer() {
+    var q = i.value.trim().toLowerCase();
+    if (q.length < 2) { r.hidden = true; r.innerHTML = ''; return; }
+    var trouves = [];
+    for (var k = 0; k < donnees.length && trouves.length < 8; k++)
+      if (donnees[k].t.toLowerCase().indexOf(q) > -1) trouves.push(donnees[k]);
+    ecrire(trouves);
+  }
+  function chercher() {
+    if (i.value.trim().length < 2) { r.hidden = true; r.innerHTML = ''; return; }
+    if (donnees) { filtrer(); return; }
+    fetch(i.dataset.index).then(function (x) { return x.json(); })
+      .then(function (d) { donnees = d; filtrer(); });
+  }
+  i.addEventListener('input', chercher);
+  i.addEventListener('focus', chercher);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { r.hidden = true; i.blur(); }
+  });
+})();
+</script>
 </body>
 </html>
