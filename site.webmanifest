@@ -1,0 +1,11 @@
+{
+  "name": "Cookerize",
+  "short_name": "Cookerize",
+  "icons": [
+    {"src": "img/icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png"}
+  ],
+  "theme_color": "#8a6a3f",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
