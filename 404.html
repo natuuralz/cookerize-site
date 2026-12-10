@@ -302,7 +302,13 @@
     ouvrirPartage(partage[1])
   } else {
     // Toute autre adresse inconnue : page « introuvable » sobre.
-    const langue = choisirLangue((navigator.language || 'fr').slice(0, 2))
+    // La langue vient d'abord de l'adresse : une adresse sous /es/ qui n'existe
+    // pas se dit en espagnol, même si le navigateur est en français. Le
+    // navigateur ne sert qu'aux adresses hors des trois dossiers de langue.
+    const prefixe = (window.location.pathname.split('/')[1] || '').toLowerCase()
+    const langue = ['fr', 'en', 'es'].includes(prefixe)
+      ? prefixe
+      : choisirLangue((navigator.language || 'fr').slice(0, 2))
     preparerBoutons(langue)
     $('ouvrir-app').hidden = true
     montrerMessage('pageInconnue', langue)
