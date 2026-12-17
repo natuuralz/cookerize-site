@@ -7,7 +7,7 @@
 
   <url>
     <loc>https://www.cookerize.net/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cookerize.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cookerize.net/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cookerize.net/es/"/>
@@ -268,6 +268,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cookerize.net/en/delete-account.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cookerize.net/es/eliminar-cuenta.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cookerize.net/en/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://www.cookerize.net/recettes/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cookerize.net/recettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cookerize.net/en/recipes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cookerize.net/es/recetas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cookerize.net/en/recipes/"/>
+  </url>
+  <url>
+    <loc>https://www.cookerize.net/en/recipes/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cookerize.net/recettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cookerize.net/en/recipes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cookerize.net/es/recetas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cookerize.net/en/recipes/"/>
+  </url>
+  <url>
+    <loc>https://www.cookerize.net/es/recetas/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cookerize.net/recettes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cookerize.net/en/recipes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cookerize.net/es/recetas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cookerize.net/en/recipes/"/>
   </url>
 
 </urlset>

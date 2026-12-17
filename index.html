@@ -4,46 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookerize — votre carnet de recettes, qui répond avant vous</title>
-<!-- Détection de la langue du navigateur — elle n'agit QUE sur cette page
-     d'accueil de la racine. Le français reste ici ; l'espagnol part sur es/ ;
-     et TOUTES les autres langues partent sur l'anglais (en/), qui sert de
-     repli universel. Le script est placé dans <head>, avant tout affichage :
-     la redirection est donc immédiate, sans saut visible.
-     Sans JavaScript (ou script bloqué), RIEN ne bouge : cette page reste la
-     page française, entièrement lisible et navigable. Aucune autre page du
-     site n'est concernée, et les adresses confidentialite.html et
-     suppression-compte.html (fiche Google Play) ne redirigent jamais. -->
-<script>
-(function () {
-  try {
-    // 1. On respecte d'abord un choix explicite : paramètre ?lang=… ou
-    //    préférence mémorisée quand la personne a cliqué Français/English/Español.
-    var choix = null;
-    var m = /(?:^|[?&])lang=(fr|en|es)(?:&|$)/.exec(location.search);
-    if (m) { choix = m[1]; }
-    if (!choix) { try { choix = localStorage.getItem('cookerize-langue'); } catch (e) {} }
-
-    var cible = choix;
-    if (!cible) {
-      // 2. Sinon, on lit les langues du navigateur, par ordre de préférence.
-      var listes = (navigator.languages && navigator.languages.length)
-        ? navigator.languages : [navigator.language || ''];
-      cible = 'en'; // repli universel par défaut : tout ce qui n'est ni fr ni es
-      for (var i = 0; i < listes.length; i++) {
-        var l = String(listes[i]).toLowerCase();
-        if (l.indexOf('fr') === 0) { cible = 'fr'; break; }
-        if (l.indexOf('es') === 0) { cible = 'es'; break; }
-      }
-    }
-
-    // 3. Redirection immédiate. Pour le français : on ne fait rien.
-    if (cible === 'es') { location.replace('es/index.html'); }
-    else if (cible === 'en') { location.replace('en/index.html'); }
-  } catch (e) {
-    /* JS indisponible : la page française s'affiche normalement, rien n'est cassé. */
-  }
-})();
-</script>
+<!-- Redirection automatique selon la langue du navigateur : RETIRÉE le 13/12/2026.
+     Elle envoyait Googlebot (qui lit en anglais) vers en/index.html : Google
+     enregistrait la page d'accueil française comme « page avec redirection »,
+     avec en/ pour adresse canonique — la page d'accueil française n'était donc
+     jamais indexée. Une redirection ne doit pas décider à la place du visiteur :
+     le sélecteur de langue (Français / English / Español) est là pour ça, et les
+     balises hreflang déclarent les trois versions aux moteurs. -->
 <meta name="description" content="Cuisinez avec ce que vous avez : plus de 1200 recettes illustrées, la création assistée, un plan de cuisson qui tient l'horloge. Hors ligne, sans compte.">
 <!-- SEO-GEO : bloc posé le 17/11/2026 — début -->
 <script type="application/ld+json">
